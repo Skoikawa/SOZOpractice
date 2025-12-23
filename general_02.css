@@ -1,0 +1,164 @@
+body {
+  font-family: sans-serif;
+  background: #fff;
+}
+
+.container {
+  width: 400px;
+  margin: 30px auto;
+}
+
+h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.post {
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 200px;
+  height: 24px;
+}
+
+textarea {
+  width: 300px;
+  height: 80px;
+}
+
+.btn-post {
+  padding: 5px 15px;
+  background: #e6f0ff;
+  border: 1px solid #999;
+  cursor: pointer;
+}
+
+.list h2 {
+  margin-bottom: 10px;
+}
+
+.view__article {
+  background: #dff0dc;
+  padding: 15px;
+  border: 1px solid #999;
+}
+
+.view__article h3 {
+  margin: 0 0 10px;
+}
+
+.view__article p {
+  margin-bottom: 15px;
+}
+
+
+.actions {
+  text-align: right;
+}
+
+.edit__btn {
+  background: #ffe4a1;
+  border: 1px solid #999;
+  padding: 4px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.delete__btn {
+  background: #f5b5b5;
+  border: 1px solid #999;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.update__btn {
+  background: #70a2e0;
+  border: 1px solid #999;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.cancel__btn {
+  background: #70a2e0;
+  border: 1px solid #999;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.modal{
+  visibility:hidden;
+  max-width:36rem;
+  padding:2rem;
+  border-radius:.5rem;
+  inset:10rem 0 auto;
+  margin : auto;
+  background:#fff;
+  z-index:9999;
+  position: absolute;
+}
+
+.mask{
+  background:rgba(0,0,0,.6);
+  position: fixed;
+  inset:0 ;
+  margin:auto;
+  z-index: 9998;
+  visibility: hidden;
+}
+
+.modal__delete{
+  visibility:hidden;
+  max-width:36rem;
+  padding:2 rem;
+  border-radius:.5rem;
+  inset:10rem 0 auto;
+  margin:auto;
+  background:#fff;
+  z-index:9999;
+  position: absolute;
+}
+
+.mask__delete{
+  background:rgba(0,0,0,.6);
+  visibility:hidden;
+  position:fixed;
+  inset:0;
+  margin:auto;
+  z-index:9998;  
+}
+
+.modal__closeDelete {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal__closeUpdate {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>記事の投稿＆編集</title>
+  <link rel="stylesheet" href="../css/general_02.css">
+</head>
+<body>
+
+  <div class="container">
+    
+      <h2>新規投稿</h2>
+
+      <form id = "form">
+
+        <label>タイトル<br>
+        <input type="text" id="input__title">
+        </label>
+
+        <label>内容<br>
+        <textarea id="input__contents"></textarea>
+        </label>  
+
+      <button type="submit" class="btn-post" id="btn-post">投稿ボタン</button>
+      </form>
+    
+    
+      <section class="list">
+      <h2>投稿済みの記事一覧</h2>
+      <!-- 投稿時の画面 -->
+      <div class="view__article" id="view__article">
+        <h3>タイトル</h3>
+        <div id="article__title"></div>
+        <p>記事内容</p>
+        <div id="article__contents"></div>
+        <div class="actions">
+          <button type="button" class="edit__btn">編集</button>
+          <button type="button" class="delete__btn">削除</button>
+        </div>    
+      </div>
+       <!-- 編集時の画面-->
+      <div class ="edit__article" id="edit__article">
+        <label>
+          タイトル<br>
+          <input type="text" class="edit__title">  
+        </label>
+        <label>内容<br>
+          <textarea class="edit__contents"></textarea>
+        </label>
+        
+        <div class="actions">
+           <button type="button" class="update__btn">更新</button>
+           <button type="button" class="cancel__btn">キャンセル</button>
+        </div>
+      </div>
+    </section>
+
+    <!--更新モーダル画面-->
+    <section class="modal">
+     <p>タイトル</p>
+     <div id ="modal__title"></div>
+     <p>内容</p>
+     <div id ="modal__contents"></div>
+     <button type="button" class="modal__btn">ＯＫ</button>
+     <button class="modal__closeUpdate">×</button>
+    </section>
+    <div class="mask"></div> 
+
+    <!--削除モーダル画面-->
+    <section class="modal__delete">
+     <p>タイトル</p>
+     <div id ="modal__deleteTitle"></div>
+     <p>内容</p>
+     <div id ="modal__deleteContents"></div>
+     <button type="button" class="modal__deleteBtn">ＯＫ</button>
+     <button class="modal__closeDelete" >×</button>
+    </section>
+    <div class="mask__delete"></div> 
+   
+      
+
+  </div>
+ <script src = "../js/general_02.js"></script>
+</body>
+</html×
