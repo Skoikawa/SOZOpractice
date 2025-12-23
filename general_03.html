@@ -1,0 +1,48 @@
+<!DOCTYPE HTML>
+<html lang ="ja">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>ブラックジャック</title>
+        <link rel="stylesheet" href ="../css/general_03.css">
+    </head>
+
+    <body>
+        <div class="area__Opponent">
+            <h2>相手手札</h2>
+            <div class="card__Opponent" id="card__Opponent"></div>
+            <div class="sum__Opponent"></div>
+            <div class="result__Opponent"></div>
+        </div>
+
+        <div class="gamestart">
+            
+            <div class="button__Gamestart">
+            <button type="button" class="button__Start">ゲームスタート</button>
+            <button type="button" class="button__Reset">リセット</button>
+            </div>
+            
+            <div class="carddeck">
+                <img class="img__Carddeck" src="../image/back.png">
+            </div>
+            <div class="result">結果</div>
+
+        </div>
+
+          <div class="area__Player">
+            <h2>自分手札</h2>
+            <div class="card__Player" id="card__Player"></div>
+            <div class="sum__Player"></div>
+            
+            <div class="button__Player">
+                <button type="button" class="button__Add">追加</button>
+                <button type="button" class="button__Noadd">追加しない</button>
+            </div>
+            
+            
+        </div>
+
+        <script SRC="../js/general_03.js"></script>
+    </body>
+
+</html>

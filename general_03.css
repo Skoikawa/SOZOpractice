@@ -1,0 +1,98 @@
+
+button{
+    background:rgb(54, 45, 90) ;
+    color: white;
+    width: 150px;
+    height:80px;
+    font-size: 16px;
+    cursor: pointer;
+    margin:5px 20px;
+}
+
+.area__Opponent{
+    background-color: rgb(96, 211, 96);
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    height: 30rem;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-bottom:25px;
+}
+
+h2{
+  text-align: center;
+}
+
+.card__Opponent{
+    text-align: center;
+}
+
+.sum__Opponent{
+    text-align: center;
+}
+
+.result__Opponent{
+    text-align:center;
+}
+
+.gamestart{
+    background-color: rgb(96, 211, 96);
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    height: 25rem;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-bottom:25px;
+}
+
+.button__Gamestart{
+    text-align:center ;
+    margin:25px;
+}
+
+
+.carddeck{
+    text-align:center ;
+}
+
+.img__Carddeck{
+    width:100px;
+    height:auto; 
+}
+
+.card__Player img,
+.card__Opponent img {
+  width: 100px;      
+  height: auto;     
+  margin-right: 8px;
+}
+
+
+.area__Player{
+    background-color: rgb(96, 211, 96);
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    height: 30rem;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-bottom:25px;
+}
+
+.card__Player{
+    text-align: center;
+}
+
+.sum__Player{
+    text-align: center;
+}
+
+.button__Player{
+    text-align: center;
+}
+
+.result{
+    text-align:center;
+}
