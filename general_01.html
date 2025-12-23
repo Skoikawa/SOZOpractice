@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>会員登録ページ</title>
+    <link rel="stylesheet" href="../css/general_01.css">
+</head>
+
+<body>
+    <h1>入力項目</h1>
+    
+    <form id ="registerForm">
+
+        <label>名前
+            <input type="text" id = "name">
+        </label>
+ 
+        <label>ユーザーネーム
+            <input type="text" id = "username">
+        </label>
+
+        <label>メールアドレス
+            <input type="email" id = "email">
+        </label>
+
+        <label>パスワード
+            <input type="password" id = "password">
+        </label>
+
+        <label>パスワード確認
+            <input type="password" id = "passwordConfirm">
+        </label>
+
+        <label>郵便番号
+            <input type="text" id = "zip" maxlength="7">
+            <button type="button" id = "zipSearch">検索</button>
+        </label>
+
+        <label>都道府県
+            <input type="text" id = "pref">
+        </label>
+
+        <label>市区町村
+            <input type = "text" id="city">
+        </label>
+
+        <label>番地
+            <input type ="text" id ="address">
+        </label>
+
+        <button type="submit">登録</button>
+        </form>
+    
+    <script src = "../js/general_01.js"></script>
+
+</body>
+</html>
